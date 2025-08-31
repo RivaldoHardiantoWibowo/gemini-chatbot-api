@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini AI Chatbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 flex flex-col min-h-screen">
+
+    <header class="w-full bg-white shadow p-4">
+      <h1 class="text-2xl font-bold text-center text-indigo-600">
+        Gemini AI Chatbot
+      </h1>
+    </header>
+
+    <main class="flex-1 flex justify-center">
+      <div class="container w-full max-w-4xl flex flex-col bg-white shadow-inner">
+        <div
+          id="chat-box"
+          class="flex-1 overflow-y-auto p-6 space-y-4 bg-gray-50"
+        ></div>
+
+        <form
+          id="chat-form"
+          class="flex items-center border-t border-gray-300 p-4 bg-white"
+        >
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Type your message..."
+            autocomplete="off"
+            required
+            class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          />
+          <button
+            type="submit"
+            class="ml-3 bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 transition"
+          >
+            Send
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  </body>
+</html>
